@@ -1,0 +1,65 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env
+.env.*
+!.env.example
+.env*.local
+credentials.json
+secrets/
+
+# typescript
+*.tsbuildinfo
+
+# generated native folders
+/ios
+/android
+
+# Local runtime and preview supervisors
+.appforge-runtime/
+.runtime/
+*.pid
+*.log
+*.sock
+
+# AppForge mutable run state and builder/reviewer evidence
+/appforge/log.md
+/appforge/progress.json
+/appforge/route.json
+/appforge/status-dashboard.html
+/appforge/reviews/
+/appforge/runs/
+
+# Asset-generation helper checkout; canonical outputs are force-added by manifest
+/appforge/assets/lottie-player/
